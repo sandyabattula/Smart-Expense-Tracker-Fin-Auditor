@@ -197,25 +197,6 @@ Transactions are automatically categorized using keyword-based pattern matching.
 - Multi-Device Access
 - Advanced Financial Forecasting
 
----
-
-## 👥 Team Streak
-
-### Team Members
-
-| Name | Role | SUC Number | Roll Number |
-|--------|--------|------------|------------|
-| Satyaveni Bonthu | Team Lead | 2460850348 | 18 |
-| Sandya Battula | Team Member | 2460850352 | 19 |
-| Santhoshi Karagana | Team Member | 2460850362 | 20 |
-| Kankshitha Oduru | Team Member | 2460850390 | 34 |
-| Ramya Sri | Team Member | 2460850326 | 15 |
-
-**Campus:** Aditya ASLW  
-**Class & Section:** BCA - B
-
----
-
 ## 🎯 Project Outcomes
 
 ✅ Offline-First Financial Management System
